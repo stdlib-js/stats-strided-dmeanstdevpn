@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-04)
+## Unreleased (2026-12-15)
 
 <section class="bug-fixes">
 
@@ -16,12 +16,25 @@
 
 <!-- /.bug-fixes -->
 
+<section class="breaking-changes">
+
+### BREAKING CHANGES
+
+-   [`12ebec1`](https://github.com/stdlib-js/stdlib/commit/12ebec1a486225e13d28f4eef63394978bd1a428): use separate output arrays
+
+    -   To migrate, users should provide separate output arrays instead of a single array for storing both the mean and variance. This change stems from a desire to unify the API design for strided functions returning multiple scalars values, some of which may require different precision (e.g., returning a count).
+
+</section>
+
+<!-- /.breaking-changes -->
+
 <section class="commits">
 
 ### Commits
 
 <details>
 
+-   [`12ebec1`](https://github.com/stdlib-js/stdlib/commit/12ebec1a486225e13d28f4eef63394978bd1a428) - **refactor:** update `stats/strided/dmeanvarpn` to use separate output arrays [(#16966)](https://github.com/stdlib-js/stdlib/pull/16966) _(by Ujjwal Verma, Athan Reines)_
 -   [`f82b54b`](https://github.com/stdlib-js/stdlib/commit/f82b54b5e08de9cea9aaf6e6d179960bc583f3e9) - **docs:** update Markdown equation elements _(by stdlib-bot)_
 -   [`60fa32a`](https://github.com/stdlib-js/stdlib/commit/60fa32af22c74ab1576032702a40bc7d94329b86) - **docs:** fix C examples [(#16736)](https://github.com/stdlib-js/stdlib/pull/16736) _(by Subham Mahapatra)_
 -   [`b09c612`](https://github.com/stdlib-js/stdlib/commit/b09c612f9be0a34d98f1363ef795cb26d4b0525b) - **fix:** use `offsetOut` when the output stride is negative [(#16735)](https://github.com/stdlib-js/stdlib/pull/16735) _(by Subham Mahapatra)_
@@ -38,11 +51,13 @@
 
 ### Contributors
 
-A total of 3 people contributed to this release. Thank you to the following contributors:
+A total of 5 people contributed to this release. Thank you to the following contributors:
 
+-   Athan Reines
 -   Karan Anand
 -   Subham Mahapatra
 -   Uday Kakade
+-   Ujjwal Verma
 
 </section>
 
